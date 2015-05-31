@@ -1,0 +1,1 @@
+1. Użytkownik wchodzi na stronę głowną,wyświetla mu się ekran tytułowy aplikacji
